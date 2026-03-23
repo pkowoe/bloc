@@ -1,12 +1,4 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/legacy.dart';
 
-class CounterProvider with ChangeNotifier {
-  int _value = 0;
-
-  int get value => _value;
-
-  void increment() {
-    _value++;
-    notifyListeners();
-  }
-}
+final counterProvider = StateProvider<int>((ref) => 0);
